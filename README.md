@@ -8,6 +8,7 @@ No mismatch labels exist in the source data. SIA bootstraps its own binary super
 (Stage 1), fine-tunes a classifier on it (Stage 2), and produces a hallucination-free Evidence
 Dossier for every flagged ticket (Stage 3).
 
+DEPLOYED LINK: https://support-integrity-auditor-dash.streamlit.app/
 ---
 
 ## 1. Architecture
